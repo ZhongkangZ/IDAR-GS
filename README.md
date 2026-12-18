@@ -1,10 +1,10 @@
-# FeatOptGS: Feature-Optimized 3D Gaussian Splatting for Sparse-View Synthesis
+# IDAR-GS: Image decomposition priors and adaptive Gaussian refinement for sparse-view 3D Gaussian splatting
 
 [Ning Xing](https://orcid.org/), [Zhongkang Zhang](https://orcid.org/0009-0004-0933-3853), [Catarina Moreira](https://orcid.org/), [Joaquim Jorge](https://orcid.org/)
 
 ## Overview
 
-FeatOptGS introduces a novel method for enhancing 3D reconstruction and novel view synthesis under sparse-view conditions. By combining innovative image decomposition feature extraction, geometric consistency optimization, and Gaussian ellipsoid splitting mechanisms, FeatOptGS significantly improves rendering clarity and accuracy, addressing issues of detail loss and blur in traditional Gaussian ellipsoids. Our method demonstrates superior performance in complex scenes, maintaining high rendering quality and inference speed across various resolutions and training viewpoints.
+IDAR-GS introduces a novel method for enhancing 3D reconstruction and novel view synthesis under sparse-view conditions. By combining innovative image decomposition feature extraction, geometric consistency optimization, and Gaussian ellipsoid splitting mechanisms, FeatOptGS significantly improves rendering clarity and accuracy, addressing issues of detail loss and blur in traditional Gaussian ellipsoids. Our method demonstrates superior performance in complex scenes, maintaining high rendering quality and inference speed across various resolutions and training viewpoints.
 
 ## Features
 
