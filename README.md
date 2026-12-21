@@ -1,6 +1,6 @@
 # IDAR-GS: Image decomposition priors and adaptive Gaussian refinement for sparse-view 3D Gaussian splatting
 
-[Ning Xing](https://orcid.org/), [Zhongkang Zhang](https://orcid.org/0009-0004-0933-3853), [Catarina Moreira](https://orcid.org/), [Joaquim Jorge](https://orcid.org/)
+[X. Ning](https://orcid.org/), [F. Xue](https://orcid.org/), [J. Zhan](https://orcid.org/), [Z. Zhang](https://orcid.org/0009-0004-0933-3853), [M. Hao](https://orcid.org/), [H. Ghayvat](https://orcid.org/)
 
 ## Overview
 
